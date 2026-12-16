@@ -2,7 +2,7 @@
   "target_date": "20261215",
   "krx_base_date": "20261215",
   "min_val_eok": 10.0,
-  "updated_at": "2026-12-16 13:30:03",
+  "updated_at": "2026-12-16 15:04:39",
   "top30_overall": [
     {
       "시장": "KOSDAQ",
@@ -12663,352 +12663,597 @@
     {
       "no": 282,
       "name": "전자장비와기기",
-      "change_rate": 2.69,
-      "rise_count": 11,
+      "change_rate": 1.92,
+      "rise_count": 10,
       "valid_count": 24,
       "total_count": 25,
-      "rise_ratio": 45.8,
-      "today_val_eok": 5934.6,
+      "rise_ratio": 41.7,
+      "today_val_eok": 7245.3,
       "avg_val_eok": 11326.9,
-      "val_inc_ratio": -47.6,
+      "val_inc_ratio": -36.0,
       "leaders": [
         {
           "code": "009150",
           "name": "삼성전기",
-          "price": "945,000",
-          "rate": "3.96",
-          "val_eok": 4575.3
+          "price": "940,000",
+          "rate": "3.41",
+          "val_eok": 5471.7
         },
         {
           "code": "353200",
           "name": "대덕전자",
-          "price": "83,500",
-          "rate": "2.71",
-          "val_eok": 530.3
+          "price": "84,100",
+          "rate": "3.44",
+          "val_eok": 712.9
         },
         {
           "code": "011070",
           "name": "LG이노텍",
-          "price": "315,500",
-          "rate": "0.00",
-          "val_eok": 400.5
+          "price": "311,500",
+          "rate": "-1.27",
+          "val_eok": 467.1
         }
       ],
       "rank": 1
     },
     {
-      "no": 272,
-      "name": "화학",
-      "change_rate": 2.54,
-      "rise_count": 44,
-      "valid_count": 61,
-      "total_count": 62,
-      "rise_ratio": 72.1,
-      "today_val_eok": 2389.2,
-      "avg_val_eok": 2976.3,
-      "val_inc_ratio": -19.7,
-      "leaders": [
-        {
-          "code": "457190",
-          "name": "이수스페셜티케미컬",
-          "price": "91,500",
-          "rate": "3.62",
-          "val_eok": 565.6
-        },
-        {
-          "code": "051910",
-          "name": "LG화학",
-          "price": "269,000",
-          "rate": "5.28",
-          "val_eok": 560.8
-        },
-        {
-          "code": "003670",
-          "name": "포스코퓨처엠",
-          "price": "185,700",
-          "rate": "2.09",
-          "val_eok": 349.3
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "no": 306,
-      "name": "전기장비",
-      "change_rate": 2.29,
-      "rise_count": 11,
-      "valid_count": 13,
-      "total_count": 14,
-      "rise_ratio": 84.6,
-      "today_val_eok": 2502.1,
-      "avg_val_eok": 5273.7,
-      "val_inc_ratio": -52.6,
-      "leaders": [
-        {
-          "code": "267260",
-          "name": "HD현대일렉트릭",
-          "price": "530,500",
-          "rate": "4.64",
-          "val_eok": 623.9
-        },
-        {
-          "code": "298040",
-          "name": "효성중공업",
-          "price": "2,133,000",
-          "rate": "2.65",
-          "val_eok": 592.9
-        },
-        {
-          "code": "010120",
-          "name": "LS ELECTRIC",
-          "price": "147,200",
-          "rate": "1.10",
-          "val_eok": 462.9
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "no": 278,
-      "name": "반도체와반도체장비",
-      "change_rate": 2.02,
-      "rise_count": 12,
-      "valid_count": 12,
-      "total_count": 12,
-      "rise_ratio": 100.0,
-      "today_val_eok": 47903.4,
-      "avg_val_eok": 91031.8,
-      "val_inc_ratio": -47.4,
-      "leaders": [
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "price": "1,187,000",
-          "rate": "2.77",
-          "val_eok": 25763.7
-        },
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "price": "173,800",
-          "rate": "1.22",
-          "val_eok": 18267.8
-        },
-        {
-          "code": "402340",
-          "name": "SK스퀘어",
-          "price": "709,000",
-          "rate": "4.57",
-          "val_eok": 2195.0
-        }
-      ],
-      "rank": 4
-    },
-    {
       "no": 283,
       "name": "전기제품",
-      "change_rate": 2.01,
-      "rise_count": 7,
+      "change_rate": 1.87,
+      "rise_count": 5,
       "valid_count": 12,
       "total_count": 12,
-      "rise_ratio": 58.3,
-      "today_val_eok": 2385.4,
+      "rise_ratio": 41.7,
+      "today_val_eok": 3041.5,
       "avg_val_eok": 5387.2,
-      "val_inc_ratio": -55.7,
+      "val_inc_ratio": -43.5,
       "leaders": [
         {
           "code": "006400",
           "name": "삼성SDI",
-          "price": "483,000",
-          "rate": "1.26",
-          "val_eok": 1429.4
+          "price": "484,000",
+          "rate": "1.47",
+          "val_eok": 1796.7
         },
         {
           "code": "373220",
           "name": "LG에너지솔루션",
           "price": "359,500",
           "rate": "3.16",
-          "val_eok": 661.5
+          "val_eok": 860.4
         },
         {
           "code": "001820",
           "name": "삼화콘덴서",
-          "price": "92,400",
-          "rate": "2.44",
-          "val_eok": 136.3
+          "price": "92,800",
+          "rate": "2.88",
+          "val_eok": 170.6
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "no": 272,
+      "name": "화학",
+      "change_rate": 1.79,
+      "rise_count": 37,
+      "valid_count": 63,
+      "total_count": 64,
+      "rise_ratio": 58.7,
+      "today_val_eok": 3110.1,
+      "avg_val_eok": 2943.8,
+      "val_inc_ratio": 5.6,
+      "leaders": [
+        {
+          "code": "051910",
+          "name": "LG화학",
+          "price": "267,000",
+          "rate": "4.50",
+          "val_eok": 785.7
+        },
+        {
+          "code": "457190",
+          "name": "이수스페셜티케미컬",
+          "price": "88,500",
+          "rate": "0.23",
+          "val_eok": 746.4
+        },
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "price": "185,700",
+          "rate": "2.09",
+          "val_eok": 446.6
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "no": 315,
+      "name": "손해보험",
+      "change_rate": 1.76,
+      "rise_count": 8,
+      "valid_count": 11,
+      "total_count": 11,
+      "rise_ratio": 72.7,
+      "today_val_eok": 1093.0,
+      "avg_val_eok": 1352.7,
+      "val_inc_ratio": -19.2,
+      "leaders": [
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "price": "157,100",
+          "rate": "3.56",
+          "val_eok": 374.9
+        },
+        {
+          "code": "000810",
+          "name": "삼성화재",
+          "price": "517,000",
+          "rate": "1.17",
+          "val_eok": 340.1
+        },
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "price": "38,550",
+          "rate": "5.18",
+          "val_eok": 230.0
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "no": 306,
+      "name": "전기장비",
+      "change_rate": 1.7,
+      "rise_count": 10,
+      "valid_count": 13,
+      "total_count": 14,
+      "rise_ratio": 76.9,
+      "today_val_eok": 3325.8,
+      "avg_val_eok": 5273.7,
+      "val_inc_ratio": -36.9,
+      "leaders": [
+        {
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "price": "527,000",
+          "rate": "3.94",
+          "val_eok": 788.9
+        },
+        {
+          "code": "298040",
+          "name": "효성중공업",
+          "price": "2,134,000",
+          "rate": "2.69",
+          "val_eok": 733.2
+        },
+        {
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "price": "147,200",
+          "rate": "1.10",
+          "val_eok": 614.0
         }
       ],
       "rank": 5
     },
     {
-      "no": 315,
-      "name": "손해보험",
-      "change_rate": 1.05,
-      "rise_count": 8,
+      "no": 278,
+      "name": "반도체와반도체장비",
+      "change_rate": 1.59,
+      "rise_count": 11,
       "valid_count": 11,
       "total_count": 11,
-      "rise_ratio": 72.7,
-      "today_val_eok": 764.8,
-      "avg_val_eok": 1352.7,
-      "val_inc_ratio": -43.5,
+      "rise_ratio": 100.0,
+      "today_val_eok": 60583.3,
+      "avg_val_eok": 90792.2,
+      "val_inc_ratio": -33.3,
       "leaders": [
         {
-          "code": "000810",
-          "name": "삼성화재",
-          "price": "516,000",
-          "rate": "0.98",
-          "val_eok": 271.4
+          "code": "000660",
+          "name": "SK하이닉스",
+          "price": "1,178,000",
+          "rate": "1.99",
+          "val_eok": 32816.5
         },
         {
-          "code": "005830",
-          "name": "DB손해보험",
-          "price": "154,700",
-          "rate": "1.98",
-          "val_eok": 246.2
+          "code": "005930",
+          "name": "삼성전자",
+          "price": "173,900",
+          "rate": "1.28",
+          "val_eok": 22636.4
         },
         {
-          "code": "001450",
-          "name": "현대해상",
-          "price": "37,650",
-          "rate": "2.73",
-          "val_eok": 151.2
+          "code": "402340",
+          "name": "SK스퀘어",
+          "price": "703,000",
+          "rate": "3.69",
+          "val_eok": 3117.4
         }
       ],
       "rank": 6
     },
     {
-      "no": 305,
-      "name": "항공사",
-      "change_rate": 0.77,
-      "rise_count": 5,
-      "valid_count": 8,
-      "total_count": 9,
-      "rise_ratio": 62.5,
-      "today_val_eok": 1091.9,
-      "avg_val_eok": 1603.3,
-      "val_inc_ratio": -31.9,
+      "no": 301,
+      "name": "은행",
+      "change_rate": 0.7,
+      "rise_count": 7,
+      "valid_count": 11,
+      "total_count": 11,
+      "rise_ratio": 63.6,
+      "today_val_eok": 4588.8,
+      "avg_val_eok": 5056.0,
+      "val_inc_ratio": -9.2,
       "leaders": [
         {
-          "code": "003490",
-          "name": "대한항공",
-          "price": "30,550",
-          "rate": "0.16",
-          "val_eok": 436.4
+          "code": "105560",
+          "name": "KB금융",
+          "price": "135,700",
+          "rate": "1.27",
+          "val_eok": 1901.5
         },
         {
-          "code": "180640",
-          "name": "한진칼",
-          "price": "173,700",
-          "rate": "0.70",
-          "val_eok": 302.9
+          "code": "055550",
+          "name": "신한지주",
+          "price": "80,900",
+          "rate": "1.00",
+          "val_eok": 905.8
         },
         {
-          "code": "089590",
-          "name": "제주항공",
-          "price": "11,170",
-          "rate": "6.48",
-          "val_eok": 189.3
+          "code": "086790",
+          "name": "하나금융지주",
+          "price": "106,100",
+          "rate": "0.47",
+          "val_eok": 867.3
         }
       ],
       "rank": 7
     },
     {
-      "no": 330,
-      "name": "생명보험",
-      "change_rate": 0.75,
+      "no": 323,
+      "name": "해운사",
+      "change_rate": 0.6,
       "rise_count": 3,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 100.0,
-      "today_val_eok": 290.2,
-      "avg_val_eok": 1010.4,
-      "val_inc_ratio": -71.3,
+      "valid_count": 8,
+      "total_count": 8,
+      "rise_ratio": 37.5,
+      "today_val_eok": 309.7,
+      "avg_val_eok": 697.8,
+      "val_inc_ratio": -55.6,
       "leaders": [
         {
-          "code": "032830",
-          "name": "삼성생명",
-          "price": "245,500",
-          "rate": "0.61",
-          "val_eok": 230.3
+          "code": "011200",
+          "name": "HMM",
+          "price": "22,550",
+          "rate": "1.35",
+          "val_eok": 158.6
         },
         {
-          "code": "088350",
-          "name": "한화생명",
-          "price": "3,560",
-          "rate": "1.14",
-          "val_eok": 47.1
+          "code": "028670",
+          "name": "팬오션",
+          "price": "4,935",
+          "rate": "-4.17",
+          "val_eok": 109.7
         },
         {
-          "code": "085620",
-          "name": "미래에셋생명",
-          "price": "21,400",
-          "rate": "2.64",
-          "val_eok": 12.8
+          "code": "003280",
+          "name": "흥아해운",
+          "price": "1,469",
+          "rate": "-2.07",
+          "val_eok": 19.7
         }
       ],
       "rank": 8
     },
     {
-      "no": 295,
-      "name": "에너지장비및서비스",
-      "change_rate": 0.71,
-      "rise_count": 6,
-      "valid_count": 13,
-      "total_count": 13,
-      "rise_ratio": 46.2,
-      "today_val_eok": 406.3,
-      "avg_val_eok": 1501.7,
-      "val_inc_ratio": -72.9,
+      "no": 330,
+      "name": "생명보험",
+      "change_rate": 0.53,
+      "rise_count": 3,
+      "valid_count": 3,
+      "total_count": 3,
+      "rise_ratio": 100.0,
+      "today_val_eok": 408.8,
+      "avg_val_eok": 1010.4,
+      "val_inc_ratio": -59.5,
       "leaders": [
         {
-          "code": "009830",
-          "name": "한화솔루션",
-          "price": "22,750",
-          "rate": "0.66",
-          "val_eok": 181.5
+          "code": "032830",
+          "name": "삼성생명",
+          "price": "245,000",
+          "rate": "0.41",
+          "val_eok": 303.1
         },
         {
-          "code": "322000",
-          "name": "HD현대에너지솔루션",
-          "price": "91,800",
-          "rate": "1.77",
-          "val_eok": 88.4
+          "code": "088350",
+          "name": "한화생명",
+          "price": "3,680",
+          "rate": "4.55",
+          "val_eok": 89.0
         },
         {
-          "code": "336260",
-          "name": "두산퓨얼셀",
-          "price": "27,950",
-          "rate": "-0.89",
-          "val_eok": 39.3
+          "code": "085620",
+          "name": "미래에셋생명",
+          "price": "21,250",
+          "rate": "1.92",
+          "val_eok": 16.7
         }
       ],
       "rank": 9
     },
     {
+      "no": 297,
+      "name": "가정용품",
+      "change_rate": 0.25,
+      "rise_count": 0,
+      "valid_count": 2,
+      "total_count": 2,
+      "rise_ratio": 0.0,
+      "today_val_eok": 0.6,
+      "avg_val_eok": 2.9,
+      "val_inc_ratio": -78.6,
+      "leaders": [
+        {
+          "code": "012690",
+          "name": "모나리자",
+          "price": "1,302",
+          "rate": "-0.61",
+          "val_eok": 0.4
+        },
+        {
+          "code": "009770",
+          "name": "삼정펄프",
+          "price": "23,925",
+          "rate": "-1.34",
+          "val_eok": 0.2
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "no": 25,
+      "name": "기타",
+      "change_rate": 0.13,
+      "rise_count": 100,
+      "valid_count": 100,
+      "total_count": 100,
+      "rise_ratio": 100.0,
+      "today_val_eok": 17567.6,
+      "avg_val_eok": 0.0,
+      "val_inc_ratio": 0.0,
+      "leaders": [
+        {
+          "code": "494310",
+          "name": "KODEX 반도체레버리지",
+          "price": "30,755",
+          "rate": "5.42",
+          "val_eok": 2713.5
+        },
+        {
+          "code": "488080",
+          "name": "TIGER 반도체TOP10레버리지",
+          "price": "13,510",
+          "rate": "4.73",
+          "val_eok": 2201.6
+        },
+        {
+          "code": "396500",
+          "name": "TIGER 반도체TOP10",
+          "price": "24,990",
+          "rate": "2.75",
+          "val_eok": 2122.2
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "no": 310,
+      "name": "광고",
+      "change_rate": 0.11,
+      "rise_count": 1,
+      "valid_count": 3,
+      "total_count": 3,
+      "rise_ratio": 33.3,
+      "today_val_eok": 138.0,
+      "avg_val_eok": 133.7,
+      "val_inc_ratio": 3.2,
+      "leaders": [
+        {
+          "code": "030000",
+          "name": "제일기획",
+          "price": "18,970",
+          "rate": "1.83",
+          "val_eok": 127.9
+        },
+        {
+          "code": "214320",
+          "name": "이노션",
+          "price": "16,630",
+          "rate": "0.00",
+          "val_eok": 7.5
+        },
+        {
+          "code": "035000",
+          "name": "HS애드",
+          "price": "6,380",
+          "rate": "-1.09",
+          "val_eok": 2.6
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "no": 296,
+      "name": "운송인프라",
+      "change_rate": 0.02,
+      "rise_count": 1,
+      "valid_count": 3,
+      "total_count": 3,
+      "rise_ratio": 33.3,
+      "today_val_eok": 101.7,
+      "avg_val_eok": 87.1,
+      "val_inc_ratio": 16.8,
+      "leaders": [
+        {
+          "code": "088980",
+          "name": "맥쿼리인프라",
+          "price": "9,440",
+          "rate": "0.21",
+          "val_eok": 84.8
+        },
+        {
+          "code": "415640",
+          "name": "KB발해인프라",
+          "price": "10,000",
+          "rate": "-0.89",
+          "val_eok": 9.3
+        },
+        {
+          "code": "005430",
+          "name": "한국공항",
+          "price": "97,300",
+          "rate": "-1.12",
+          "val_eok": 7.7
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "no": 295,
+      "name": "에너지장비및서비스",
+      "change_rate": 0.02,
+      "rise_count": 3,
+      "valid_count": 13,
+      "total_count": 13,
+      "rise_ratio": 23.1,
+      "today_val_eok": 540.6,
+      "avg_val_eok": 1501.7,
+      "val_inc_ratio": -64.0,
+      "leaders": [
+        {
+          "code": "009830",
+          "name": "한화솔루션",
+          "price": "22,600",
+          "rate": "0.00",
+          "val_eok": 241.7
+        },
+        {
+          "code": "322000",
+          "name": "HD현대에너지솔루션",
+          "price": "89,700",
+          "rate": "-0.55",
+          "val_eok": 111.7
+        },
+        {
+          "code": "336260",
+          "name": "두산퓨얼셀",
+          "price": "27,800",
+          "rate": "-1.42",
+          "val_eok": 56.2
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "no": 280,
+      "name": "부동산",
+      "change_rate": -0.1,
+      "rise_count": 8,
+      "valid_count": 25,
+      "total_count": 27,
+      "rise_ratio": 32.0,
+      "today_val_eok": 54.4,
+      "avg_val_eok": 99.0,
+      "val_inc_ratio": -45.1,
+      "leaders": [
+        {
+          "code": "395400",
+          "name": "SK리츠",
+          "price": "4,955",
+          "rate": "-1.69",
+          "val_eok": 7.3
+        },
+        {
+          "code": "330590",
+          "name": "롯데리츠",
+          "price": "3,305",
+          "rate": "1.07",
+          "val_eok": 5.8
+        },
+        {
+          "code": "034830",
+          "name": "한국토지신탁",
+          "price": "987",
+          "rate": "-1.10",
+          "val_eok": 5.3
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "no": 329,
+      "name": "도로와철도운송",
+      "change_rate": -0.14,
+      "rise_count": 2,
+      "valid_count": 5,
+      "total_count": 5,
+      "rise_ratio": 40.0,
+      "today_val_eok": 39.4,
+      "avg_val_eok": 325.1,
+      "val_inc_ratio": -87.9,
+      "leaders": [
+        {
+          "code": "084670",
+          "name": "동양고속",
+          "price": "35,750",
+          "rate": "-0.97",
+          "val_eok": 20.9
+        },
+        {
+          "code": "000650",
+          "name": "천일고속",
+          "price": "206,500",
+          "rate": "1.98",
+          "val_eok": 10.6
+        },
+        {
+          "code": "089860",
+          "name": "롯데렌탈",
+          "price": "58,400",
+          "rate": "0.17",
+          "val_eok": 5.2
+        }
+      ],
+      "rank": 16
+    },
+    {
       "no": 269,
       "name": "디스플레이장비및부품",
-      "change_rate": 0.48,
-      "rise_count": 2,
+      "change_rate": -0.17,
+      "rise_count": 1,
       "valid_count": 2,
       "total_count": 3,
-      "rise_ratio": 100.0,
-      "today_val_eok": 21.2,
+      "rise_ratio": 50.0,
+      "today_val_eok": 27.5,
       "avg_val_eok": 195.3,
-      "val_inc_ratio": -89.1,
+      "val_inc_ratio": -85.9,
       "leaders": [
         {
           "code": "001210",
           "name": "금호전기",
-          "price": "6,940",
-          "rate": "0.29",
-          "val_eok": 17.8
+          "price": "6,850",
+          "rate": "-1.01",
+          "val_eok": 22.4
         },
         {
           "code": "108320",
           "name": "LX세미콘",
           "price": "23,300",
           "rate": "0.43",
-          "val_eok": 3.4
+          "val_eok": 5.1
         },
         {
           "code": "009310",
@@ -13018,415 +13263,134 @@
           "val_eok": 0.0
         }
       ],
-      "rank": 10
+      "rank": 17
     },
     {
-      "no": 323,
-      "name": "해운사",
-      "change_rate": 0.4,
-      "rise_count": 3,
-      "valid_count": 8,
-      "total_count": 8,
-      "rise_ratio": 37.5,
-      "today_val_eok": 206.1,
-      "avg_val_eok": 697.8,
-      "val_inc_ratio": -70.5,
+      "no": 303,
+      "name": "가구",
+      "change_rate": -0.19,
+      "rise_count": 2,
+      "valid_count": 7,
+      "total_count": 7,
+      "rise_ratio": 28.6,
+      "today_val_eok": 5.3,
+      "avg_val_eok": 21.7,
+      "val_inc_ratio": -75.8,
       "leaders": [
         {
-          "code": "011200",
-          "name": "HMM",
-          "price": "22,500",
-          "rate": "1.12",
-          "val_eok": 103.1
-        },
-        {
-          "code": "028670",
-          "name": "팬오션",
-          "price": "4,915",
-          "rate": "-4.56",
-          "val_eok": 74.2
-        },
-        {
-          "code": "005880",
-          "name": "대한해운",
-          "price": "1,923",
-          "rate": "-1.23",
-          "val_eok": 12.9
-        }
-      ],
-      "rank": 11
-    },
-    {
-      "no": 301,
-      "name": "은행",
-      "change_rate": 0.35,
-      "rise_count": 6,
-      "valid_count": 11,
-      "total_count": 11,
-      "rise_ratio": 54.5,
-      "today_val_eok": 3689.5,
-      "avg_val_eok": 5056.0,
-      "val_inc_ratio": -27.0,
-      "leaders": [
-        {
-          "code": "105560",
-          "name": "KB금융",
-          "price": "135,400",
-          "rate": "1.04",
-          "val_eok": 1645.9
-        },
-        {
-          "code": "086790",
-          "name": "하나금융지주",
-          "price": "105,700",
-          "rate": "0.09",
-          "val_eok": 668.5
-        },
-        {
-          "code": "055550",
-          "name": "신한지주",
-          "price": "80,200",
-          "rate": "0.12",
-          "val_eok": 657.4
-        }
-      ],
-      "rank": 12
-    },
-    {
-      "no": 297,
-      "name": "가정용품",
-      "change_rate": 0.35,
-      "rise_count": 0,
-      "valid_count": 2,
-      "total_count": 2,
-      "rise_ratio": 0.0,
-      "today_val_eok": 0.5,
-      "avg_val_eok": 2.9,
-      "val_inc_ratio": -83.1,
-      "leaders": [
-        {
-          "code": "012690",
-          "name": "모나리자",
-          "price": "1,306",
-          "rate": "-0.31",
-          "val_eok": 0.3
-        },
-        {
-          "code": "009770",
-          "name": "삼정펄프",
-          "price": "24,050",
-          "rate": "-0.82",
-          "val_eok": 0.2
-        }
-      ],
-      "rank": 13
-    },
-    {
-      "no": 25,
-      "name": "기타",
-      "change_rate": 0.27,
-      "rise_count": 100,
-      "valid_count": 100,
-      "total_count": 100,
-      "rise_ratio": 100.0,
-      "today_val_eok": 13027.8,
-      "avg_val_eok": 0.0,
-      "val_inc_ratio": 0.0,
-      "leaders": [
-        {
-          "code": "494310",
-          "name": "KODEX 반도체레버리지",
-          "price": "30,740",
-          "rate": "5.36",
-          "val_eok": 2054.0
-        },
-        {
-          "code": "488080",
-          "name": "TIGER 반도체TOP10레버리지",
-          "price": "13,610",
-          "rate": "5.50",
-          "val_eok": 1650.9
-        },
-        {
-          "code": "396500",
-          "name": "TIGER 반도체TOP10",
-          "price": "25,085",
-          "rate": "3.15",
-          "val_eok": 1638.2
-        }
-      ],
-      "rank": 14
-    },
-    {
-      "no": 276,
-      "name": "복합기업",
-      "change_rate": 0.2,
-      "rise_count": 10,
-      "valid_count": 23,
-      "total_count": 23,
-      "rise_ratio": 43.5,
-      "today_val_eok": 1322.6,
-      "avg_val_eok": 2877.8,
-      "val_inc_ratio": -54.0,
-      "leaders": [
-        {
-          "code": "000150",
-          "name": "두산",
-          "price": "592,000",
-          "rate": "1.89",
-          "val_eok": 643.0
-        },
-        {
-          "code": "028260",
-          "name": "삼성물산",
-          "price": "284,500",
+          "code": "009240",
+          "name": "한샘",
+          "price": "28,250",
           "rate": "0.18",
-          "val_eok": 310.7
+          "val_eok": 2.5
         },
         {
-          "code": "003550",
-          "name": "LG",
-          "price": "99,900",
-          "rate": "-0.89",
-          "val_eok": 81.2
+          "code": "071950",
+          "name": "코아스",
+          "price": "704",
+          "rate": "-2.90",
+          "val_eok": 0.8
+        },
+        {
+          "code": "011090",
+          "name": "에넥스",
+          "price": "1,729",
+          "rate": "1.71",
+          "val_eok": 0.6
         }
       ],
-      "rank": 15
-    },
-    {
-      "no": 310,
-      "name": "광고",
-      "change_rate": 0.17,
-      "rise_count": 1,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 33.3,
-      "today_val_eok": 100.5,
-      "avg_val_eok": 133.7,
-      "val_inc_ratio": -24.8,
-      "leaders": [
-        {
-          "code": "030000",
-          "name": "제일기획",
-          "price": "18,910",
-          "rate": "1.50",
-          "val_eok": 92.6
-        },
-        {
-          "code": "214320",
-          "name": "이노션",
-          "price": "16,630",
-          "rate": "0.00",
-          "val_eok": 5.8
-        },
-        {
-          "code": "035000",
-          "name": "HS애드",
-          "price": "6,390",
-          "rate": "-0.93",
-          "val_eok": 2.0
-        }
-      ],
-      "rank": 16
+      "rank": 18
     },
     {
       "no": 321,
       "name": "증권",
-      "change_rate": -0.05,
-      "rise_count": 13,
+      "change_rate": -0.32,
+      "rise_count": 14,
       "valid_count": 34,
       "total_count": 34,
-      "rise_ratio": 38.2,
-      "today_val_eok": 792.5,
+      "rise_ratio": 41.2,
+      "today_val_eok": 1151.5,
       "avg_val_eok": 2050.3,
-      "val_inc_ratio": -61.3,
+      "val_inc_ratio": -43.8,
       "leaders": [
+        {
+          "code": "071050",
+          "name": "한국금융지주",
+          "price": "135,000",
+          "rate": "-2.88",
+          "val_eok": 216.8
+        },
         {
           "code": "016360",
           "name": "삼성증권",
-          "price": "75,300",
-          "rate": "-1.18",
-          "val_eok": 159.1
+          "price": "75,000",
+          "rate": "-1.57",
+          "val_eok": 205.0
         },
         {
           "code": "006800",
           "name": "미래에셋증권",
           "price": "23,250",
           "rate": "-1.06",
-          "val_eok": 143.5
-        },
-        {
-          "code": "071050",
-          "name": "한국금융지주",
-          "price": "135,100",
-          "rate": "-2.81",
-          "val_eok": 142.4
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "no": 292,
-      "name": "핸드셋",
-      "change_rate": -0.06,
-      "rise_count": 2,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 66.7,
-      "today_val_eok": 42.1,
-      "avg_val_eok": 74.9,
-      "val_inc_ratio": -43.8,
-      "leaders": [
-        {
-          "code": "192650",
-          "name": "드림텍",
-          "price": "6,330",
-          "rate": "-0.47",
-          "val_eok": 29.8
-        },
-        {
-          "code": "097520",
-          "name": "엠씨넥스",
-          "price": "17,240",
-          "rate": "2.01",
-          "val_eok": 9.4
-        },
-        {
-          "code": "000670",
-          "name": "영풍",
-          "price": "28,400",
-          "rate": "1.25",
-          "val_eok": 2.9
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "no": 318,
-      "name": "종이와목재",
-      "change_rate": -0.08,
-      "rise_count": 5,
-      "valid_count": 10,
-      "total_count": 10,
-      "rise_ratio": 50.0,
-      "today_val_eok": 211.8,
-      "avg_val_eok": 43.9,
-      "val_inc_ratio": 382.2,
-      "leaders": [
-        {
-          "code": "004540",
-          "name": "깨끗한나라",
-          "price": "1,823",
-          "rate": "1.73",
-          "val_eok": 205.0
-        },
-        {
-          "code": "004545",
-          "name": "깨끗한나라우",
-          "price": "8,330",
-          "rate": "29.95",
-          "val_eok": 4.1
-        },
-        {
-          "code": "000180",
-          "name": "성창기업지주",
-          "price": "5,760",
-          "rate": "-2.04",
-          "val_eok": 0.8
+          "val_eok": 196.8
         }
       ],
       "rank": 19
     },
     {
-      "no": 320,
-      "name": "건축제품",
-      "change_rate": -0.1,
+      "no": 264,
+      "name": "백화점과일반상점",
+      "change_rate": -0.41,
       "rise_count": 3,
-      "valid_count": 4,
-      "total_count": 4,
-      "rise_ratio": 75.0,
-      "today_val_eok": 2.4,
-      "avg_val_eok": 4.8,
-      "val_inc_ratio": -49.3,
+      "valid_count": 13,
+      "total_count": 13,
+      "rise_ratio": 23.1,
+      "today_val_eok": 472.0,
+      "avg_val_eok": 702.9,
+      "val_inc_ratio": -32.8,
       "leaders": [
         {
-          "code": "014280",
-          "name": "금강공업",
-          "price": "4,110",
-          "rate": "0.24",
-          "val_eok": 1.4
+          "code": "004170",
+          "name": "신세계",
+          "price": "241,000",
+          "rate": "-1.23",
+          "val_eok": 128.3
         },
         {
-          "code": "005750",
-          "name": "대림바스",
-          "price": "4,170",
-          "rate": "-0.36",
-          "val_eok": 0.7
+          "code": "023530",
+          "name": "롯데쇼핑",
+          "price": "71,300",
+          "rate": "-1.11",
+          "val_eok": 101.8
         },
         {
-          "code": "006570",
-          "name": "대림통상",
-          "price": "1,694",
-          "rate": "1.80",
-          "val_eok": 0.4
+          "code": "282330",
+          "name": "BGF리테일",
+          "price": "140,200",
+          "rate": "1.96",
+          "val_eok": 78.0
         }
       ],
       "rank": 20
     },
     {
-      "no": 296,
-      "name": "운송인프라",
-      "change_rate": -0.17,
-      "rise_count": 1,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 33.3,
-      "today_val_eok": 75.3,
-      "avg_val_eok": 87.1,
-      "val_inc_ratio": -13.5,
-      "leaders": [
-        {
-          "code": "088980",
-          "name": "맥쿼리인프라",
-          "price": "9,440",
-          "rate": "0.21",
-          "val_eok": 62.4
-        },
-        {
-          "code": "415640",
-          "name": "KB발해인프라",
-          "price": "10,000",
-          "rate": "-0.89",
-          "val_eok": 7.0
-        },
-        {
-          "code": "005430",
-          "name": "한국공항",
-          "price": "97,400",
-          "rate": "-1.02",
-          "val_eok": 6.0
-        }
-      ],
-      "rank": 21
-    },
-    {
       "no": 293,
       "name": "컴퓨터와주변기기",
-      "change_rate": -0.17,
+      "change_rate": -0.46,
       "rise_count": 0,
       "valid_count": 1,
       "total_count": 2,
       "rise_ratio": 0.0,
-      "today_val_eok": 0.1,
+      "today_val_eok": 0.2,
       "avg_val_eok": 1.0,
-      "val_inc_ratio": -88.8,
+      "val_inc_ratio": -76.6,
       "leaders": [
         {
           "code": "004920",
           "name": "씨아이테크",
-          "price": "4,780",
-          "rate": "-1.85",
-          "val_eok": 0.1
+          "price": "4,855",
+          "rate": "-0.31",
+          "val_eok": 0.2
         },
         {
           "code": "044380",
@@ -13436,465 +13400,494 @@
           "val_eok": 0.0
         }
       ],
-      "rank": 22
+      "rank": 21
     },
     {
-      "no": 280,
-      "name": "부동산",
-      "change_rate": -0.18,
-      "rise_count": 6,
-      "valid_count": 25,
-      "total_count": 27,
-      "rise_ratio": 24.0,
-      "today_val_eok": 38.5,
-      "avg_val_eok": 99.0,
-      "val_inc_ratio": -61.1,
+      "no": 318,
+      "name": "종이와목재",
+      "change_rate": -0.5,
+      "rise_count": 4,
+      "valid_count": 10,
+      "total_count": 10,
+      "rise_ratio": 40.0,
+      "today_val_eok": 221.8,
+      "avg_val_eok": 43.9,
+      "val_inc_ratio": 404.9,
       "leaders": [
         {
-          "code": "395400",
-          "name": "SK리츠",
-          "price": "4,995",
-          "rate": "-0.89",
-          "val_eok": 4.9
+          "code": "004540",
+          "name": "깨끗한나라",
+          "price": "1,801",
+          "rate": "0.50",
+          "val_eok": 213.8
         },
         {
-          "code": "330590",
-          "name": "롯데리츠",
-          "price": "3,270",
-          "rate": "0.00",
+          "code": "004545",
+          "name": "깨끗한나라우",
+          "price": "8,330",
+          "rate": "29.95",
           "val_eok": 4.1
         },
         {
-          "code": "377190",
-          "name": "디앤디플랫폼리츠",
-          "price": "1,646",
-          "rate": "-0.36",
-          "val_eok": 2.8
+          "code": "009580",
+          "name": "무림P&P",
+          "price": "1,761",
+          "rate": "-1.89",
+          "val_eok": 1.1
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "no": 305,
+      "name": "항공사",
+      "change_rate": -0.52,
+      "rise_count": 3,
+      "valid_count": 8,
+      "total_count": 9,
+      "rise_ratio": 37.5,
+      "today_val_eok": 1345.2,
+      "avg_val_eok": 1603.3,
+      "val_inc_ratio": -16.1,
+      "leaders": [
+        {
+          "code": "003490",
+          "name": "대한항공",
+          "price": "30,600",
+          "rate": "0.33",
+          "val_eok": 565.6
+        },
+        {
+          "code": "180640",
+          "name": "한진칼",
+          "price": "170,700",
+          "rate": "-1.04",
+          "val_eok": 353.5
+        },
+        {
+          "code": "089590",
+          "name": "제주항공",
+          "price": "10,590",
+          "rate": "0.95",
+          "val_eok": 235.1
         }
       ],
       "rank": 23
     },
     {
-      "no": 329,
-      "name": "도로와철도운송",
-      "change_rate": -0.29,
-      "rise_count": 0,
-      "valid_count": 5,
-      "total_count": 5,
-      "rise_ratio": 0.0,
-      "today_val_eok": 32.9,
-      "avg_val_eok": 325.1,
-      "val_inc_ratio": -89.9,
+      "no": 290,
+      "name": "교육서비스",
+      "change_rate": -0.54,
+      "rise_count": 2,
+      "valid_count": 4,
+      "total_count": 4,
+      "rise_ratio": 50.0,
+      "today_val_eok": 2.1,
+      "avg_val_eok": 2.0,
+      "val_inc_ratio": 7.9,
       "leaders": [
         {
-          "code": "084670",
-          "name": "동양고속",
-          "price": "35,500",
-          "rate": "-1.66",
-          "val_eok": 18.7
+          "code": "100220",
+          "name": "비상교육",
+          "price": "5,200",
+          "rate": "-0.76",
+          "val_eok": 1.4
         },
         {
-          "code": "000650",
-          "name": "천일고속",
-          "price": "202,500",
-          "rate": "0.00",
-          "val_eok": 7.8
+          "code": "019680",
+          "name": "대교",
+          "price": "1,424",
+          "rate": "0.07",
+          "val_eok": 0.4
         },
         {
-          "code": "089860",
-          "name": "롯데렌탈",
-          "price": "58,250",
-          "rate": "-0.09",
-          "val_eok": 4.0
+          "code": "019685",
+          "name": "대교우B",
+          "price": "984",
+          "rate": "-0.81",
+          "val_eok": 0.3
         }
       ],
       "rank": 24
     },
     {
-      "no": 303,
-      "name": "가구",
-      "change_rate": -0.3,
-      "rise_count": 1,
-      "valid_count": 7,
-      "total_count": 7,
-      "rise_ratio": 14.3,
-      "today_val_eok": 4.4,
-      "avg_val_eok": 21.7,
-      "val_inc_ratio": -79.8,
+      "no": 320,
+      "name": "건축제품",
+      "change_rate": -0.57,
+      "rise_count": 2,
+      "valid_count": 4,
+      "total_count": 4,
+      "rise_ratio": 50.0,
+      "today_val_eok": 5.0,
+      "avg_val_eok": 4.8,
+      "val_inc_ratio": 4.7,
       "leaders": [
         {
-          "code": "009240",
-          "name": "한샘",
-          "price": "28,200",
-          "rate": "0.00",
-          "val_eok": 2.0
+          "code": "014280",
+          "name": "금강공업",
+          "price": "4,090",
+          "rate": "-0.24",
+          "val_eok": 3.6
         },
         {
-          "code": "071950",
-          "name": "코아스",
-          "price": "707",
-          "rate": "-2.48",
-          "val_eok": 0.8
+          "code": "005750",
+          "name": "대림바스",
+          "price": "4,150",
+          "rate": "-0.84",
+          "val_eok": 0.9
         },
         {
-          "code": "134790",
-          "name": "시디즈",
-          "price": "19,780",
-          "rate": "-0.35",
+          "code": "006570",
+          "name": "대림통상",
+          "price": "1,683",
+          "rate": "1.14",
           "val_eok": 0.5
         }
       ],
       "rank": 25
     },
     {
-      "no": 271,
-      "name": "레저용장비와제품",
-      "change_rate": -0.32,
-      "rise_count": 1,
-      "valid_count": 2,
-      "total_count": 2,
-      "rise_ratio": 50.0,
-      "today_val_eok": 1.7,
-      "avg_val_eok": 2.4,
-      "val_inc_ratio": -28.5,
+      "no": 276,
+      "name": "복합기업",
+      "change_rate": -0.58,
+      "rise_count": 9,
+      "valid_count": 23,
+      "total_count": 23,
+      "rise_ratio": 39.1,
+      "today_val_eok": 1758.2,
+      "avg_val_eok": 2877.8,
+      "val_inc_ratio": -38.9,
       "leaders": [
         {
-          "code": "011420",
-          "name": "갤럭시아에스엠",
-          "price": "1,210",
-          "rate": "-0.82",
-          "val_eok": 1.2
+          "code": "000150",
+          "name": "두산",
+          "price": "583,000",
+          "rate": "0.34",
+          "val_eok": 867.6
         },
         {
-          "code": "002450",
-          "name": "삼익악기",
-          "price": "1,016",
-          "rate": "0.10",
-          "val_eok": 0.5
+          "code": "028260",
+          "name": "삼성물산",
+          "price": "283,500",
+          "rate": "-0.18",
+          "val_eok": 388.9
+        },
+        {
+          "code": "003550",
+          "name": "LG",
+          "price": "98,900",
+          "rate": "-1.88",
+          "val_eok": 117.6
         }
       ],
       "rank": 26
     },
     {
-      "no": 289,
-      "name": "건축자재",
-      "change_rate": -0.32,
-      "rise_count": 5,
-      "valid_count": 30,
-      "total_count": 30,
-      "rise_ratio": 16.7,
-      "today_val_eok": 96.5,
-      "avg_val_eok": 163.9,
-      "val_inc_ratio": -41.1,
+      "no": 292,
+      "name": "핸드셋",
+      "change_rate": -0.62,
+      "rise_count": 2,
+      "valid_count": 3,
+      "total_count": 3,
+      "rise_ratio": 66.7,
+      "today_val_eok": 52.1,
+      "avg_val_eok": 74.9,
+      "val_inc_ratio": -30.4,
       "leaders": [
         {
-          "code": "002380",
-          "name": "KCC",
-          "price": "443,500",
-          "rate": "1.03",
-          "val_eok": 66.1
+          "code": "192650",
+          "name": "드림텍",
+          "price": "6,260",
+          "rate": "-1.57",
+          "val_eok": 34.7
         },
         {
-          "code": "058730",
-          "name": "다스코",
-          "price": "2,875",
-          "rate": "0.17",
-          "val_eok": 5.6
+          "code": "097520",
+          "name": "엠씨넥스",
+          "price": "17,290",
+          "rate": "2.31",
+          "val_eok": 12.2
         },
         {
-          "code": "300720",
-          "name": "한일시멘트",
-          "price": "15,460",
-          "rate": "-1.21",
+          "code": "000670",
+          "name": "영풍",
+          "price": "28,350",
+          "rate": "1.07",
           "val_eok": 5.3
         }
       ],
       "rank": 27
     },
     {
-      "no": 304,
-      "name": "철강",
-      "change_rate": -0.54,
-      "rise_count": 14,
-      "valid_count": 38,
-      "total_count": 40,
-      "rise_ratio": 36.8,
-      "today_val_eok": 894.3,
-      "avg_val_eok": 1201.5,
-      "val_inc_ratio": -25.6,
+      "no": 289,
+      "name": "건축자재",
+      "change_rate": -0.74,
+      "rise_count": 8,
+      "valid_count": 30,
+      "total_count": 30,
+      "rise_ratio": 26.7,
+      "today_val_eok": 132.5,
+      "avg_val_eok": 163.9,
+      "val_inc_ratio": -19.2,
       "leaders": [
         {
-          "code": "008970",
-          "name": "KBI동양철관",
-          "price": "1,333",
-          "rate": "18.59",
-          "val_eok": 339.3
+          "code": "002380",
+          "name": "KCC",
+          "price": "440,500",
+          "rate": "0.34",
+          "val_eok": 87.8
         },
         {
-          "code": "005490",
-          "name": "POSCO홀딩스",
-          "price": "273,000",
-          "rate": "-0.55",
-          "val_eok": 280.9
+          "code": "058730",
+          "name": "다스코",
+          "price": "2,870",
+          "rate": "0.00",
+          "val_eok": 7.1
         },
         {
-          "code": "071090",
-          "name": "하이스틸",
-          "price": "3,120",
-          "rate": "6.85",
-          "val_eok": 89.0
+          "code": "300720",
+          "name": "한일시멘트",
+          "price": "15,390",
+          "rate": "-1.66",
+          "val_eok": 5.9
         }
       ],
       "rank": 28
     },
     {
+      "no": 304,
+      "name": "철강",
+      "change_rate": -0.77,
+      "rise_count": 12,
+      "valid_count": 38,
+      "total_count": 40,
+      "rise_ratio": 31.6,
+      "today_val_eok": 1620.7,
+      "avg_val_eok": 1201.5,
+      "val_inc_ratio": 34.9,
+      "leaders": [
+        {
+          "code": "008970",
+          "name": "KBI동양철관",
+          "price": "1,455",
+          "rate": "29.45",
+          "val_eok": 659.9
+        },
+        {
+          "code": "005490",
+          "name": "POSCO홀딩스",
+          "price": "272,500",
+          "rate": "-0.73",
+          "val_eok": 371.6
+        },
+        {
+          "code": "071090",
+          "name": "하이스틸",
+          "price": "3,250",
+          "rate": "11.30",
+          "val_eok": 240.2
+        }
+      ],
+      "rank": 29
+    },
+    {
       "no": 270,
       "name": "자동차부품",
-      "change_rate": -0.62,
-      "rise_count": 21,
-      "valid_count": 42,
-      "total_count": 45,
-      "rise_ratio": 50.0,
-      "today_val_eok": 641.1,
-      "avg_val_eok": 1105.8,
-      "val_inc_ratio": -42.0,
+      "change_rate": -0.88,
+      "rise_count": 18,
+      "valid_count": 40,
+      "total_count": 43,
+      "rise_ratio": 45.0,
+      "today_val_eok": 754.9,
+      "avg_val_eok": 1065.4,
+      "val_inc_ratio": -29.1,
       "leaders": [
         {
           "code": "161390",
           "name": "한국타이어앤테크놀로지",
           "price": "64,000",
           "rate": "0.47",
-          "val_eok": 173.9
+          "val_eok": 234.3
         },
         {
           "code": "204320",
           "name": "HL만도",
-          "price": "40,400",
-          "rate": "1.13",
-          "val_eok": 104.2
+          "price": "40,250",
+          "rate": "0.75",
+          "val_eok": 131.6
         },
         {
           "code": "005850",
           "name": "에스엘",
-          "price": "51,900",
-          "rate": "7.34",
-          "val_eok": 78.6
-        }
-      ],
-      "rank": 29
-    },
-    {
-      "no": 294,
-      "name": "통신장비",
-      "change_rate": -0.68,
-      "rise_count": 2,
-      "valid_count": 2,
-      "total_count": 3,
-      "rise_ratio": 100.0,
-      "today_val_eok": 54.4,
-      "avg_val_eok": 118.7,
-      "val_inc_ratio": -54.2,
-      "leaders": [
-        {
-          "code": "489790",
-          "name": "한화비전",
-          "price": "43,300",
-          "rate": "0.70",
-          "val_eok": 45.2
-        },
-        {
-          "code": "033240",
-          "name": "자화전자",
-          "price": "16,820",
-          "rate": "0.72",
-          "val_eok": 9.2
-        },
-        {
-          "code": "019490",
-          "name": "엑시큐어하이트론",
-          "price": "541",
-          "rate": "0.00",
-          "val_eok": 0.0
+          "price": "52,300",
+          "rate": "8.17",
+          "val_eok": 92.2
         }
       ],
       "rank": 30
     },
     {
-      "no": 290,
-      "name": "교육서비스",
-      "change_rate": -0.68,
-      "rise_count": 1,
-      "valid_count": 4,
-      "total_count": 4,
-      "rise_ratio": 25.0,
-      "today_val_eok": 1.3,
-      "avg_val_eok": 2.0,
-      "val_inc_ratio": -35.2,
+      "no": 302,
+      "name": "식품과기본식료품소매",
+      "change_rate": -0.89,
+      "rise_count": 0,
+      "valid_count": 2,
+      "total_count": 2,
+      "rise_ratio": 0.0,
+      "today_val_eok": 2.2,
+      "avg_val_eok": 1.8,
+      "val_inc_ratio": 22.7,
       "leaders": [
         {
-          "code": "100220",
-          "name": "비상교육",
-          "price": "5,230",
-          "rate": "-0.19",
-          "val_eok": 1.0
+          "code": "227840",
+          "name": "현대코퍼레이션홀딩스",
+          "price": "13,000",
+          "rate": "-1.52",
+          "val_eok": 1.6
         },
         {
-          "code": "019685",
-          "name": "대교우B",
-          "price": "974",
-          "rate": "-1.81",
-          "val_eok": 0.2
-        },
-        {
-          "code": "095720",
-          "name": "웅진씽크빅",
-          "price": "1,218",
-          "rate": "0.33",
-          "val_eok": 0.1
+          "code": "006880",
+          "name": "신송홀딩스",
+          "price": "5,030",
+          "rate": "-0.98",
+          "val_eok": 0.6
         }
       ],
       "rank": 31
     },
     {
-      "no": 264,
-      "name": "백화점과일반상점",
-      "change_rate": -0.73,
-      "rise_count": 3,
-      "valid_count": 13,
-      "total_count": 13,
-      "rise_ratio": 23.1,
-      "today_val_eok": 305.9,
-      "avg_val_eok": 702.9,
-      "val_inc_ratio": -56.5,
+      "no": 325,
+      "name": "전기유틸리티",
+      "change_rate": -0.99,
+      "rise_count": 2,
+      "valid_count": 4,
+      "total_count": 4,
+      "rise_ratio": 50.0,
+      "today_val_eok": 558.2,
+      "avg_val_eok": 554.1,
+      "val_inc_ratio": 0.7,
       "leaders": [
         {
-          "code": "004170",
-          "name": "신세계",
-          "price": "241,000",
-          "rate": "-1.23",
-          "val_eok": 82.8
+          "code": "015760",
+          "name": "한국전력",
+          "price": "27,350",
+          "rate": "-1.62",
+          "val_eok": 420.5
         },
         {
-          "code": "023530",
-          "name": "롯데쇼핑",
-          "price": "70,500",
-          "rate": "-2.22",
-          "val_eok": 72.2
+          "code": "052690",
+          "name": "한전기술",
+          "price": "78,700",
+          "rate": "3.42",
+          "val_eok": 117.4
         },
         {
-          "code": "282330",
-          "name": "BGF리테일",
-          "price": "139,500",
-          "rate": "1.45",
-          "val_eok": 50.1
+          "code": "051600",
+          "name": "한전KPS",
+          "price": "36,100",
+          "rate": "-0.14",
+          "val_eok": 17.2
         }
       ],
       "rank": 32
     },
     {
+      "no": 326,
+      "name": "항공화물운송과물류",
+      "change_rate": -1.04,
+      "rise_count": 1,
+      "valid_count": 10,
+      "total_count": 10,
+      "rise_ratio": 10.0,
+      "today_val_eok": 802.1,
+      "avg_val_eok": 348.5,
+      "val_inc_ratio": 130.1,
+      "leaders": [
+        {
+          "code": "000700",
+          "name": "유수홀딩스",
+          "price": "12,835",
+          "rate": "20.63",
+          "val_eok": 457.4
+        },
+        {
+          "code": "086280",
+          "name": "현대글로비스",
+          "price": "213,250",
+          "rate": "-1.27",
+          "val_eok": 295.9
+        },
+        {
+          "code": "000120",
+          "name": "CJ대한통운",
+          "price": "70,900",
+          "rate": "-2.21",
+          "val_eok": 37.5
+        }
+      ],
+      "rank": 33
+    },
+    {
+      "no": 271,
+      "name": "레저용장비와제품",
+      "change_rate": -1.1,
+      "rise_count": 0,
+      "valid_count": 2,
+      "total_count": 2,
+      "rise_ratio": 0.0,
+      "today_val_eok": 1.9,
+      "avg_val_eok": 2.4,
+      "val_inc_ratio": -21.8,
+      "leaders": [
+        {
+          "code": "011420",
+          "name": "갤럭시아에스엠",
+          "price": "1,207",
+          "rate": "-1.07",
+          "val_eok": 1.4
+        },
+        {
+          "code": "002450",
+          "name": "삼익악기",
+          "price": "1,011",
+          "rate": "-0.39",
+          "val_eok": 0.5
+        }
+      ],
+      "rank": 34
+    },
+    {
       "no": 279,
       "name": "건설",
-      "change_rate": -0.76,
-      "rise_count": 12,
+      "change_rate": -1.12,
+      "rise_count": 11,
       "valid_count": 37,
       "total_count": 39,
-      "rise_ratio": 32.4,
-      "today_val_eok": 1123.4,
+      "rise_ratio": 29.7,
+      "today_val_eok": 1430.2,
       "avg_val_eok": 3468.1,
-      "val_inc_ratio": -67.6,
+      "val_inc_ratio": -58.8,
       "leaders": [
         {
           "code": "028050",
           "name": "삼성E&A",
-          "price": "65,400",
-          "rate": "0.00",
-          "val_eok": 496.1
+          "price": "65,100",
+          "rate": "-0.46",
+          "val_eok": 632.3
         },
         {
           "code": "000720",
           "name": "현대건설",
           "price": "75,400",
           "rate": "-2.58",
-          "val_eok": 198.5
+          "val_eok": 243.0
         },
         {
           "code": "047040",
           "name": "대우건설",
-          "price": "11,070",
-          "rate": "-2.21",
-          "val_eok": 157.5
-        }
-      ],
-      "rank": 33
-    },
-    {
-      "no": 311,
-      "name": "포장재",
-      "change_rate": -0.79,
-      "rise_count": 4,
-      "valid_count": 16,
-      "total_count": 16,
-      "rise_ratio": 25.0,
-      "today_val_eok": 7.6,
-      "avg_val_eok": 23.7,
-      "val_inc_ratio": -67.9,
-      "leaders": [
-        {
-          "code": "014820",
-          "name": "동원시스템즈",
-          "price": "21,950",
-          "rate": "1.15",
-          "val_eok": 3.0
-        },
-        {
-          "code": "008730",
-          "name": "율촌화학",
-          "price": "9,210",
-          "rate": "0.00",
-          "val_eok": 2.0
-        },
-        {
-          "code": "002310",
-          "name": "아세아제지",
-          "price": "6,150",
-          "rate": "-0.81",
-          "val_eok": 1.1
-        }
-      ],
-      "rank": 34
-    },
-    {
-      "no": 317,
-      "name": "호텔,레스토랑,레저",
-      "change_rate": -0.84,
-      "rise_count": 3,
-      "valid_count": 10,
-      "total_count": 10,
-      "rise_ratio": 30.0,
-      "today_val_eok": 98.6,
-      "avg_val_eok": 238.4,
-      "val_inc_ratio": -58.6,
-      "leaders": [
-        {
-          "code": "035250",
-          "name": "강원랜드",
-          "price": "13,210",
-          "rate": "-0.97",
-          "val_eok": 41.8
-        },
-        {
-          "code": "039130",
-          "name": "하나투어",
-          "price": "30,050",
-          "rate": "-1.15",
-          "val_eok": 19.1
-        },
-        {
-          "code": "034230",
-          "name": "파라다이스",
-          "price": "9,230",
-          "rate": "-1.39",
-          "val_eok": 16.6
+          "price": "11,100",
+          "rate": "-1.94",
+          "val_eok": 186.3
         }
       ],
       "rank": 35
@@ -13902,21 +13895,21 @@
     {
       "no": 327,
       "name": "디스플레이패널",
-      "change_rate": -0.84,
+      "change_rate": -1.13,
       "rise_count": 0,
       "valid_count": 1,
       "total_count": 2,
       "rise_ratio": 0.0,
-      "today_val_eok": 78.8,
+      "today_val_eok": 99.2,
       "avg_val_eok": 163.7,
-      "val_inc_ratio": -51.9,
+      "val_inc_ratio": -39.4,
       "leaders": [
         {
           "code": "034220",
           "name": "LG디스플레이",
-          "price": "6,820",
-          "rate": "-1.02",
-          "val_eok": 78.8
+          "price": "6,850",
+          "rate": "-0.58",
+          "val_eok": 99.2
         },
         {
           "code": "020760",
@@ -13929,73 +13922,73 @@
       "rank": 36
     },
     {
-      "no": 324,
-      "name": "상업서비스와공급품",
-      "change_rate": -0.91,
-      "rise_count": 3,
-      "valid_count": 6,
-      "total_count": 8,
-      "rise_ratio": 50.0,
-      "today_val_eok": 53.5,
-      "avg_val_eok": 182.6,
-      "val_inc_ratio": -70.7,
+      "no": 311,
+      "name": "포장재",
+      "change_rate": -1.2,
+      "rise_count": 5,
+      "valid_count": 16,
+      "total_count": 16,
+      "rise_ratio": 31.2,
+      "today_val_eok": 11.4,
+      "avg_val_eok": 23.7,
+      "val_inc_ratio": -52.0,
       "leaders": [
         {
-          "code": "012750",
-          "name": "에스원",
-          "price": "102,100",
-          "rate": "-1.83",
-          "val_eok": 36.0
+          "code": "008730",
+          "name": "율촌화학",
+          "price": "9,310",
+          "rate": "1.09",
+          "val_eok": 3.9
         },
         {
-          "code": "030190",
-          "name": "NICE평가정보",
-          "price": "17,980",
-          "rate": "1.12",
-          "val_eok": 8.7
+          "code": "014820",
+          "name": "동원시스템즈",
+          "price": "21,800",
+          "rate": "0.46",
+          "val_eok": 3.3
         },
         {
-          "code": "058850",
-          "name": "KTcs",
-          "price": "2,510",
-          "rate": "0.20",
-          "val_eok": 4.0
+          "code": "002310",
+          "name": "아세아제지",
+          "price": "6,180",
+          "rate": "-0.32",
+          "val_eok": 1.2
         }
       ],
       "rank": 37
     },
     {
-      "no": 325,
-      "name": "전기유틸리티",
-      "change_rate": -0.91,
+      "no": 307,
+      "name": "전자제품",
+      "change_rate": -1.24,
       "rise_count": 1,
       "valid_count": 4,
       "total_count": 4,
       "rise_ratio": 25.0,
-      "today_val_eok": 423.0,
-      "avg_val_eok": 554.1,
-      "val_inc_ratio": -23.7,
+      "today_val_eok": 564.3,
+      "avg_val_eok": 1139.7,
+      "val_inc_ratio": -50.5,
       "leaders": [
         {
-          "code": "015760",
-          "name": "한국전력",
-          "price": "27,350",
-          "rate": "-1.62",
-          "val_eok": 325.9
+          "code": "066570",
+          "name": "LG전자",
+          "price": "149,800",
+          "rate": "-1.06",
+          "val_eok": 544.0
         },
         {
-          "code": "052690",
-          "name": "한전기술",
-          "price": "78,300",
-          "rate": "2.89",
-          "val_eok": 82.6
+          "code": "066575",
+          "name": "LG전자우",
+          "price": "54,400",
+          "rate": "-0.91",
+          "val_eok": 17.9
         },
         {
-          "code": "051600",
-          "name": "한전KPS",
-          "price": "36,000",
-          "rate": "-0.41",
-          "val_eok": 12.2
+          "code": "008700",
+          "name": "아남전자",
+          "price": "1,300",
+          "rate": "-1.07",
+          "val_eok": 2.1
         }
       ],
       "rank": 38
@@ -14003,690 +13996,877 @@
     {
       "no": 268,
       "name": "식품",
-      "change_rate": -0.95,
-      "rise_count": 15,
+      "change_rate": -1.28,
+      "rise_count": 7,
       "valid_count": 52,
       "total_count": 52,
-      "rise_ratio": 28.8,
-      "today_val_eok": 344.2,
+      "rise_ratio": 13.5,
+      "today_val_eok": 500.6,
       "avg_val_eok": 993.5,
-      "val_inc_ratio": -65.4,
+      "val_inc_ratio": -49.6,
       "leaders": [
         {
           "code": "003230",
           "name": "삼양식품",
-          "price": "1,191,000",
-          "rate": "-1.00",
-          "val_eok": 141.2
-        },
-        {
-          "code": "271560",
-          "name": "오리온",
-          "price": "115,400",
-          "rate": "-0.86",
-          "val_eok": 46.1
+          "price": "1,189,000",
+          "rate": "-1.16",
+          "val_eok": 191.3
         },
         {
           "code": "097950",
           "name": "CJ제일제당",
-          "price": "181,900",
-          "rate": "-2.10",
-          "val_eok": 39.4
+          "price": "181,600",
+          "rate": "-2.26",
+          "val_eok": 71.1
+        },
+        {
+          "code": "271560",
+          "name": "오리온",
+          "price": "115,600",
+          "rate": "-0.69",
+          "val_eok": 66.3
         }
       ],
       "rank": 39
     },
     {
-      "no": 307,
-      "name": "전자제품",
-      "change_rate": -0.99,
+      "no": 317,
+      "name": "호텔,레스토랑,레저",
+      "change_rate": -1.29,
       "rise_count": 1,
-      "valid_count": 4,
-      "total_count": 4,
-      "rise_ratio": 25.0,
-      "today_val_eok": 407.7,
-      "avg_val_eok": 1139.7,
-      "val_inc_ratio": -64.2,
+      "valid_count": 10,
+      "total_count": 10,
+      "rise_ratio": 10.0,
+      "today_val_eok": 135.3,
+      "avg_val_eok": 238.4,
+      "val_inc_ratio": -43.3,
       "leaders": [
         {
-          "code": "066570",
-          "name": "LG전자",
-          "price": "149,900",
-          "rate": "-0.99",
-          "val_eok": 393.4
+          "code": "035250",
+          "name": "강원랜드",
+          "price": "13,130",
+          "rate": "-1.57",
+          "val_eok": 61.0
         },
         {
-          "code": "066575",
-          "name": "LG전자우",
-          "price": "54,000",
-          "rate": "-1.64",
-          "val_eok": 12.3
+          "code": "034230",
+          "name": "파라다이스",
+          "price": "9,190",
+          "rate": "-1.82",
+          "val_eok": 24.4
         },
         {
-          "code": "008700",
-          "name": "아남전자",
-          "price": "1,312",
-          "rate": "-0.15",
-          "val_eok": 1.8
+          "code": "039130",
+          "name": "하나투어",
+          "price": "29,850",
+          "rate": "-1.81",
+          "val_eok": 20.9
         }
       ],
       "rank": 40
     },
     {
-      "no": 291,
-      "name": "조선",
-      "change_rate": -1.0,
-      "rise_count": 4,
-      "valid_count": 15,
-      "total_count": 15,
-      "rise_ratio": 26.7,
-      "today_val_eok": 1242.7,
-      "avg_val_eok": 4181.4,
-      "val_inc_ratio": -70.3,
+      "no": 312,
+      "name": "가스유틸리티",
+      "change_rate": -1.44,
+      "rise_count": 0,
+      "valid_count": 10,
+      "total_count": 10,
+      "rise_ratio": 0.0,
+      "today_val_eok": 95.7,
+      "avg_val_eok": 120.2,
+      "val_inc_ratio": -20.4,
       "leaders": [
         {
-          "code": "010140",
-          "name": "삼성중공업",
-          "price": "15,240",
-          "rate": "-1.93",
-          "val_eok": 254.4
+          "code": "036460",
+          "name": "한국가스공사",
+          "price": "35,850",
+          "rate": "-1.51",
+          "val_eok": 31.1
         },
         {
-          "code": "329180",
-          "name": "HD현대중공업",
-          "price": "265,500",
-          "rate": "-0.19",
-          "val_eok": 231.4
+          "code": "004690",
+          "name": "삼천리",
+          "price": "145,900",
+          "rate": "-2.67",
+          "val_eok": 29.2
         },
         {
-          "code": "042660",
-          "name": "한화오션",
-          "price": "51,800",
-          "rate": "1.57",
-          "val_eok": 192.1
+          "code": "018670",
+          "name": "SK가스",
+          "price": "196,000",
+          "rate": "-1.31",
+          "val_eok": 20.7
         }
       ],
       "rank": 41
     },
     {
-      "no": 302,
-      "name": "식품과기본식료품소매",
-      "change_rate": -1.18,
+      "no": 333,
+      "name": "무선통신서비스",
+      "change_rate": -1.48,
       "rise_count": 0,
-      "valid_count": 2,
-      "total_count": 2,
+      "valid_count": 3,
+      "total_count": 3,
       "rise_ratio": 0.0,
-      "today_val_eok": 1.9,
-      "avg_val_eok": 1.8,
-      "val_inc_ratio": 2.0,
+      "today_val_eok": 409.9,
+      "avg_val_eok": 862.4,
+      "val_inc_ratio": -52.5,
       "leaders": [
         {
-          "code": "227840",
-          "name": "현대코퍼레이션홀딩스",
-          "price": "13,110",
-          "rate": "-0.68",
-          "val_eok": 1.3
+          "code": "017670",
+          "name": "SK텔레콤",
+          "price": "71,750",
+          "rate": "-1.44",
+          "val_eok": 330.1
         },
         {
-          "code": "006880",
-          "name": "신송홀딩스",
-          "price": "5,040",
-          "rate": "-0.79",
-          "val_eok": 0.5
+          "code": "032640",
+          "name": "LG유플러스",
+          "price": "14,700",
+          "rate": "-1.41",
+          "val_eok": 78.8
+        },
+        {
+          "code": "006490",
+          "name": "프리티",
+          "price": "2,660",
+          "rate": "-5.34",
+          "val_eok": 1.0
         }
       ],
       "rank": 42
     },
     {
-      "no": 326,
-      "name": "항공화물운송과물류",
-      "change_rate": -1.36,
-      "rise_count": 3,
-      "valid_count": 10,
-      "total_count": 10,
-      "rise_ratio": 30.0,
-      "today_val_eok": 649.5,
-      "avg_val_eok": 348.5,
-      "val_inc_ratio": 86.4,
+      "no": 324,
+      "name": "상업서비스와공급품",
+      "change_rate": -1.49,
+      "rise_count": 0,
+      "valid_count": 6,
+      "total_count": 8,
+      "rise_ratio": 0.0,
+      "today_val_eok": 73.9,
+      "avg_val_eok": 182.6,
+      "val_inc_ratio": -59.5,
       "leaders": [
         {
-          "code": "000700",
-          "name": "유수홀딩스",
-          "price": "12,835",
-          "rate": "20.63",
-          "val_eok": 426.6
+          "code": "012750",
+          "name": "에스원",
+          "price": "101,700",
+          "rate": "-2.21",
+          "val_eok": 50.4
         },
         {
-          "code": "086280",
-          "name": "현대글로비스",
-          "price": "212,000",
-          "rate": "-1.85",
-          "val_eok": 190.1
+          "code": "030190",
+          "name": "NICE평가정보",
+          "price": "17,690",
+          "rate": "-0.51",
+          "val_eok": 11.5
         },
         {
-          "code": "000120",
-          "name": "CJ대한통운",
-          "price": "71,500",
-          "rate": "-1.38",
-          "val_eok": 25.3
+          "code": "058850",
+          "name": "KTcs",
+          "price": "2,505",
+          "rate": "0.00",
+          "val_eok": 5.7
         }
       ],
       "rank": 43
     },
     {
-      "no": 309,
-      "name": "음료",
-      "change_rate": -1.38,
-      "rise_count": 2,
-      "valid_count": 9,
-      "total_count": 9,
-      "rise_ratio": 22.2,
-      "today_val_eok": 17.9,
-      "avg_val_eok": 42.7,
-      "val_inc_ratio": -58.1,
+      "no": 322,
+      "name": "비철금속",
+      "change_rate": -1.5,
+      "rise_count": 0,
+      "valid_count": 19,
+      "total_count": 20,
+      "rise_ratio": 0.0,
+      "today_val_eok": 218.8,
+      "avg_val_eok": 440.0,
+      "val_inc_ratio": -50.3,
       "leaders": [
         {
-          "code": "000080",
-          "name": "하이트진로",
-          "price": "16,320",
-          "rate": "-1.69",
-          "val_eok": 8.4
+          "code": "006110",
+          "name": "삼아알미늄",
+          "price": "56,700",
+          "rate": "-0.53",
+          "val_eok": 97.8
         },
         {
-          "code": "005300",
-          "name": "롯데칠성",
-          "price": "102,400",
-          "rate": "-1.54",
-          "val_eok": 5.8
+          "code": "010130",
+          "name": "고려아연",
+          "price": "971,000",
+          "rate": "-1.32",
+          "val_eok": 83.6
         },
         {
-          "code": "000140",
-          "name": "하이트진로홀딩스",
-          "price": "7,520",
-          "rate": "-3.34",
-          "val_eok": 1.3
+          "code": "103140",
+          "name": "풍산",
+          "price": "52,100",
+          "rate": "-1.51",
+          "val_eok": 10.9
         }
       ],
       "rank": 44
     },
     {
-      "no": 312,
-      "name": "가스유틸리티",
-      "change_rate": -1.41,
-      "rise_count": 0,
-      "valid_count": 10,
-      "total_count": 10,
-      "rise_ratio": 0.0,
-      "today_val_eok": 71.4,
-      "avg_val_eok": 120.2,
-      "val_inc_ratio": -40.6,
-      "leaders": [
-        {
-          "code": "036460",
-          "name": "한국가스공사",
-          "price": "36,000",
-          "rate": "-1.10",
-          "val_eok": 22.6
-        },
-        {
-          "code": "004690",
-          "name": "삼천리",
-          "price": "147,900",
-          "rate": "-1.33",
-          "val_eok": 22.1
-        },
-        {
-          "code": "018670",
-          "name": "SK가스",
-          "price": "194,400",
-          "rate": "-2.11",
-          "val_eok": 15.0
-        }
-      ],
-      "rank": 45
-    },
-    {
       "no": 314,
       "name": "출판",
-      "change_rate": -1.46,
+      "change_rate": -1.55,
       "rise_count": 1,
       "valid_count": 2,
       "total_count": 2,
       "rise_ratio": 50.0,
-      "today_val_eok": 1.4,
+      "today_val_eok": 1.7,
       "avg_val_eok": 2.6,
-      "val_inc_ratio": -48.8,
+      "val_inc_ratio": -36.3,
       "leaders": [
         {
           "code": "016880",
           "name": "웅진",
           "price": "1,625",
           "rate": "-4.58",
-          "val_eok": 0.8
+          "val_eok": 0.9
         },
         {
           "code": "068290",
           "name": "삼성출판사",
-          "price": "6,530",
-          "rate": "1.08",
-          "val_eok": 0.6
+          "price": "6,550",
+          "rate": "1.39",
+          "val_eok": 0.8
+        }
+      ],
+      "rank": 45
+    },
+    {
+      "no": 309,
+      "name": "음료",
+      "change_rate": -1.71,
+      "rise_count": 3,
+      "valid_count": 9,
+      "total_count": 9,
+      "rise_ratio": 33.3,
+      "today_val_eok": 25.0,
+      "avg_val_eok": 42.7,
+      "val_inc_ratio": -41.4,
+      "leaders": [
+        {
+          "code": "000080",
+          "name": "하이트진로",
+          "price": "16,270",
+          "rate": "-1.99",
+          "val_eok": 11.2
+        },
+        {
+          "code": "005300",
+          "name": "롯데칠성",
+          "price": "101,800",
+          "rate": "-2.12",
+          "val_eok": 8.9
+        },
+        {
+          "code": "000140",
+          "name": "하이트진로홀딩스",
+          "price": "7,490",
+          "rate": "-3.73",
+          "val_eok": 1.6
         }
       ],
       "rank": 46
     },
     {
-      "no": 284,
-      "name": "우주항공과국방",
-      "change_rate": -1.47,
-      "rise_count": 2,
-      "valid_count": 8,
-      "total_count": 8,
-      "rise_ratio": 25.0,
-      "today_val_eok": 1093.2,
-      "avg_val_eok": 3139.5,
-      "val_inc_ratio": -65.2,
+      "no": 291,
+      "name": "조선",
+      "change_rate": -1.88,
+      "rise_count": 4,
+      "valid_count": 15,
+      "total_count": 15,
+      "rise_ratio": 26.7,
+      "today_val_eok": 1751.9,
+      "avg_val_eok": 4181.4,
+      "val_inc_ratio": -58.1,
       "leaders": [
         {
-          "code": "012450",
-          "name": "한화에어로스페이스",
-          "price": "659,000",
-          "rate": "-2.37",
-          "val_eok": 500.7
+          "code": "010140",
+          "name": "삼성중공업",
+          "price": "15,240",
+          "rate": "-1.93",
+          "val_eok": 335.7
         },
         {
-          "code": "272210",
-          "name": "한화시스템",
-          "price": "68,800",
-          "rate": "0.88",
-          "val_eok": 179.6
+          "code": "329180",
+          "name": "HD현대중공업",
+          "price": "263,000",
+          "rate": "-1.13",
+          "val_eok": 322.3
         },
         {
-          "code": "079550",
-          "name": "LIG디펜스앤에어로스페이스",
-          "price": "401,500",
-          "rate": "-2.43",
-          "val_eok": 173.6
+          "code": "042660",
+          "name": "한화오션",
+          "price": "51,800",
+          "rate": "1.57",
+          "val_eok": 293.3
         }
       ],
       "rank": 47
     },
     {
-      "no": 266,
-      "name": "화장품",
-      "change_rate": -1.54,
+      "no": 294,
+      "name": "통신장비",
+      "change_rate": -1.94,
       "rise_count": 1,
-      "valid_count": 20,
-      "total_count": 20,
-      "rise_ratio": 5.0,
-      "today_val_eok": 903.4,
-      "avg_val_eok": 2025.6,
-      "val_inc_ratio": -55.4,
+      "valid_count": 2,
+      "total_count": 3,
+      "rise_ratio": 50.0,
+      "today_val_eok": 107.5,
+      "avg_val_eok": 118.7,
+      "val_inc_ratio": -9.5,
       "leaders": [
         {
-          "code": "278470",
-          "name": "에이피알",
-          "price": "298,500",
-          "rate": "-1.32",
-          "val_eok": 368.8
+          "code": "489790",
+          "name": "한화비전",
+          "price": "44,550",
+          "rate": "3.60",
+          "val_eok": 94.2
         },
         {
-          "code": "192820",
-          "name": "코스맥스",
-          "price": "350,000",
-          "rate": "-1.41",
-          "val_eok": 174.7
+          "code": "033240",
+          "name": "자화전자",
+          "price": "16,540",
+          "rate": "-0.96",
+          "val_eok": 13.3
         },
         {
-          "code": "161890",
-          "name": "한국콜마",
-          "price": "139,100",
-          "rate": "-1.35",
-          "val_eok": 95.1
+          "code": "019490",
+          "name": "엑시큐어하이트론",
+          "price": "541",
+          "rate": "0.00",
+          "val_eok": 0.0
         }
       ],
       "rank": 48
     },
     {
-      "no": 313,
-      "name": "석유와가스",
-      "change_rate": -1.58,
-      "rise_count": 4,
-      "valid_count": 13,
-      "total_count": 13,
-      "rise_ratio": 30.8,
-      "today_val_eok": 1445.2,
-      "avg_val_eok": 2828.5,
-      "val_inc_ratio": -48.9,
+      "no": 261,
+      "name": "제약",
+      "change_rate": -1.96,
+      "rise_count": 10,
+      "valid_count": 38,
+      "total_count": 38,
+      "rise_ratio": 26.3,
+      "today_val_eok": 1109.7,
+      "avg_val_eok": 1837.2,
+      "val_inc_ratio": -39.6,
       "leaders": [
         {
-          "code": "034730",
-          "name": "SK",
-          "price": "557,000",
-          "rate": "0.36",
-          "val_eok": 540.3
+          "code": "068270",
+          "name": "셀트리온",
+          "price": "212,000",
+          "rate": "-1.40",
+          "val_eok": 697.6
         },
         {
-          "code": "096770",
-          "name": "SK이노베이션",
-          "price": "90,500",
-          "rate": "-2.16",
-          "val_eok": 312.6
+          "code": "128940",
+          "name": "한미약품",
+          "price": "449,500",
+          "rate": "-0.44",
+          "val_eok": 248.6
         },
         {
-          "code": "078930",
-          "name": "GS",
-          "price": "73,100",
-          "rate": "-4.32",
-          "val_eok": 280.1
+          "code": "008930",
+          "name": "한미사이언스",
+          "price": "58,100",
+          "rate": "1.22",
+          "val_eok": 56.0
         }
       ],
       "rank": 49
     },
     {
-      "no": 333,
-      "name": "무선통신서비스",
-      "change_rate": -1.6,
-      "rise_count": 0,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 0.0,
-      "today_val_eok": 274.0,
-      "avg_val_eok": 862.4,
-      "val_inc_ratio": -68.2,
+      "no": 298,
+      "name": "가정용기기와용품",
+      "change_rate": -2.09,
+      "rise_count": 2,
+      "valid_count": 5,
+      "total_count": 5,
+      "rise_ratio": 40.0,
+      "today_val_eok": 102.6,
+      "avg_val_eok": 218.1,
+      "val_inc_ratio": -53.0,
       "leaders": [
         {
-          "code": "017670",
-          "name": "SK텔레콤",
-          "price": "71,700",
-          "rate": "-1.51",
-          "val_eok": 215.9
+          "code": "021240",
+          "name": "코웨이",
+          "price": "97,600",
+          "rate": "-2.50",
+          "val_eok": 84.1
         },
         {
-          "code": "032640",
-          "name": "LG유플러스",
-          "price": "14,640",
-          "rate": "-1.81",
-          "val_eok": 57.3
+          "code": "192400",
+          "name": "쿠쿠홀딩스",
+          "price": "25,450",
+          "rate": "-1.74",
+          "val_eok": 8.0
         },
         {
-          "code": "006490",
-          "name": "프리티",
-          "price": "2,645",
-          "rate": "-5.87",
-          "val_eok": 0.8
+          "code": "009450",
+          "name": "경동나비엔",
+          "price": "62,700",
+          "rate": "0.32",
+          "val_eok": 7.1
         }
       ],
       "rank": 50
     },
     {
-      "no": 261,
-      "name": "제약",
-      "change_rate": -1.61,
-      "rise_count": 12,
-      "valid_count": 36,
-      "total_count": 36,
-      "rise_ratio": 33.3,
-      "today_val_eok": 817.6,
-      "avg_val_eok": 1820.8,
-      "val_inc_ratio": -55.1,
+      "no": 299,
+      "name": "기계",
+      "change_rate": -2.09,
+      "rise_count": 5,
+      "valid_count": 22,
+      "total_count": 23,
+      "rise_ratio": 22.7,
+      "today_val_eok": 1349.4,
+      "avg_val_eok": 1992.3,
+      "val_inc_ratio": -32.3,
       "leaders": [
         {
-          "code": "068270",
-          "name": "셀트리온",
-          "price": "212,500",
-          "rate": "-1.16",
-          "val_eok": 513.4
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "price": "48,250",
+          "rate": "0.94",
+          "val_eok": 645.1
         },
         {
-          "code": "128940",
-          "name": "한미약품",
-          "price": "454,000",
-          "rate": "0.55",
-          "val_eok": 194.0
+          "code": "454910",
+          "name": "두산로보틱스",
+          "price": "54,600",
+          "rate": "-5.04",
+          "val_eok": 239.9
         },
         {
-          "code": "008930",
-          "name": "한미사이언스",
-          "price": "59,000",
-          "rate": "2.79",
-          "val_eok": 38.1
+          "code": "267270",
+          "name": "HD건설기계",
+          "price": "86,000",
+          "rate": "1.65",
+          "val_eok": 200.9
         }
       ],
       "rank": 51
     },
     {
-      "no": 281,
-      "name": "건강관리장비와용품",
-      "change_rate": -1.72,
-      "rise_count": 1,
-      "valid_count": 6,
-      "total_count": 6,
-      "rise_ratio": 16.7,
-      "today_val_eok": 19.3,
-      "avg_val_eok": 42.2,
-      "val_inc_ratio": -54.2,
+      "no": 274,
+      "name": "섬유,의류,신발,호화품",
+      "change_rate": -2.1,
+      "rise_count": 13,
+      "valid_count": 45,
+      "total_count": 46,
+      "rise_ratio": 28.9,
+      "today_val_eok": 289.8,
+      "avg_val_eok": 361.1,
+      "val_inc_ratio": -19.7,
       "leaders": [
         {
-          "code": "145720",
-          "name": "덴티움",
-          "price": "45,600",
-          "rate": "0.22",
-          "val_eok": 8.8
+          "code": "014990",
+          "name": "인디에프",
+          "price": "3,040",
+          "rate": "3.75",
+          "val_eok": 83.0
         },
         {
-          "code": "0120G0",
-          "name": "삼양바이오팜",
-          "price": "50,500",
-          "rate": "-1.94",
-          "val_eok": 6.4
+          "code": "383220",
+          "name": "F&F",
+          "price": "60,800",
+          "rate": "-1.14",
+          "val_eok": 41.5
         },
         {
-          "code": "137310",
-          "name": "에스디바이오센서",
-          "price": "6,230",
-          "rate": "-1.58",
-          "val_eok": 1.9
+          "code": "111770",
+          "name": "영원무역",
+          "price": "64,400",
+          "rate": "-3.30",
+          "val_eok": 38.1
         }
       ],
       "rank": 52
     },
     {
-      "no": 299,
-      "name": "기계",
-      "change_rate": -1.78,
-      "rise_count": 4,
-      "valid_count": 22,
-      "total_count": 23,
-      "rise_ratio": 18.2,
-      "today_val_eok": 1024.4,
-      "avg_val_eok": 1992.3,
-      "val_inc_ratio": -48.6,
+      "no": 284,
+      "name": "우주항공과국방",
+      "change_rate": -2.1,
+      "rise_count": 2,
+      "valid_count": 8,
+      "total_count": 8,
+      "rise_ratio": 25.0,
+      "today_val_eok": 1520.5,
+      "avg_val_eok": 3139.5,
+      "val_inc_ratio": -51.6,
       "leaders": [
         {
-          "code": "034020",
-          "name": "두산에너빌리티",
-          "price": "48,200",
-          "rate": "0.84",
-          "val_eok": 510.4
+          "code": "012450",
+          "name": "한화에어로스페이스",
+          "price": "654,000",
+          "rate": "-3.11",
+          "val_eok": 739.8
         },
         {
-          "code": "454910",
-          "name": "두산로보틱스",
-          "price": "54,500",
-          "rate": "-5.22",
-          "val_eok": 205.6
+          "code": "272210",
+          "name": "한화시스템",
+          "price": "68,300",
+          "rate": "0.15",
+          "val_eok": 243.6
         },
         {
-          "code": "267270",
-          "name": "HD건설기계",
-          "price": "87,450",
-          "rate": "3.37",
-          "val_eok": 121.0
+          "code": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "price": "398,500",
+          "rate": "-3.16",
+          "val_eok": 223.0
         }
       ],
       "rank": 53
     },
     {
-      "no": 322,
-      "name": "비철금속",
-      "change_rate": -1.81,
+      "no": 273,
+      "name": "자동차",
+      "change_rate": -2.11,
       "rise_count": 3,
-      "valid_count": 19,
-      "total_count": 20,
-      "rise_ratio": 15.8,
-      "today_val_eok": 163.6,
-      "avg_val_eok": 440.0,
-      "val_inc_ratio": -62.8,
+      "valid_count": 9,
+      "total_count": 10,
+      "rise_ratio": 33.3,
+      "today_val_eok": 1361.7,
+      "avg_val_eok": 2672.9,
+      "val_inc_ratio": -49.1,
       "leaders": [
         {
-          "code": "006110",
-          "name": "삼아알미늄",
-          "price": "57,500",
-          "rate": "0.88",
-          "val_eok": 80.0
+          "code": "005380",
+          "name": "현대차",
+          "price": "265,000",
+          "rate": "-1.49",
+          "val_eok": 728.9
         },
         {
-          "code": "010130",
-          "name": "고려아연",
-          "price": "964,000",
-          "rate": "-2.03",
-          "val_eok": 55.9
+          "code": "000270",
+          "name": "기아",
+          "price": "96,000",
+          "rate": "-2.93",
+          "val_eok": 433.7
         },
         {
-          "code": "103140",
-          "name": "풍산",
-          "price": "52,300",
-          "rate": "-1.13",
-          "val_eok": 7.0
+          "code": "005387",
+          "name": "현대차2우B",
+          "price": "144,800",
+          "rate": "-0.34",
+          "val_eok": 108.7
         }
       ],
       "rank": 54
     },
     {
-      "no": 274,
-      "name": "섬유,의류,신발,호화품",
-      "change_rate": -1.87,
-      "rise_count": 12,
-      "valid_count": 45,
-      "total_count": 46,
-      "rise_ratio": 26.7,
-      "today_val_eok": 170.6,
-      "avg_val_eok": 361.1,
-      "val_inc_ratio": -52.8,
+      "no": 266,
+      "name": "화장품",
+      "change_rate": -2.12,
+      "rise_count": 0,
+      "valid_count": 20,
+      "total_count": 20,
+      "rise_ratio": 0.0,
+      "today_val_eok": 1194.4,
+      "avg_val_eok": 2025.6,
+      "val_inc_ratio": -41.0,
       "leaders": [
         {
-          "code": "383220",
-          "name": "F&F",
-          "price": "60,900",
-          "rate": "-0.98",
-          "val_eok": 31.3
+          "code": "278470",
+          "name": "에이피알",
+          "price": "297,000",
+          "rate": "-1.82",
+          "val_eok": 468.6
         },
         {
-          "code": "004830",
-          "name": "덕성",
-          "price": "4,270",
-          "rate": "-5.74",
-          "val_eok": 29.1
+          "code": "192820",
+          "name": "코스맥스",
+          "price": "346,500",
+          "rate": "-2.39",
+          "val_eok": 248.1
         },
         {
-          "code": "111770",
-          "name": "영원무역",
-          "price": "64,700",
-          "rate": "-2.85",
-          "val_eok": 24.6
+          "code": "161890",
+          "name": "한국콜마",
+          "price": "137,500",
+          "rate": "-2.48",
+          "val_eok": 128.7
         }
       ],
       "rank": 55
     },
     {
-      "no": 298,
-      "name": "가정용기기와용품",
-      "change_rate": -1.88,
-      "rise_count": 2,
-      "valid_count": 5,
-      "total_count": 5,
-      "rise_ratio": 40.0,
-      "today_val_eok": 59.3,
-      "avg_val_eok": 218.1,
-      "val_inc_ratio": -72.8,
+      "no": 281,
+      "name": "건강관리장비와용품",
+      "change_rate": -2.22,
+      "rise_count": 0,
+      "valid_count": 6,
+      "total_count": 6,
+      "rise_ratio": 0.0,
+      "today_val_eok": 25.5,
+      "avg_val_eok": 42.2,
+      "val_inc_ratio": -39.7,
       "leaders": [
         {
-          "code": "021240",
-          "name": "코웨이",
-          "price": "97,800",
-          "rate": "-2.30",
-          "val_eok": 47.1
+          "code": "145720",
+          "name": "덴티움",
+          "price": "45,400",
+          "rate": "-0.22",
+          "val_eok": 11.2
         },
         {
-          "code": "192400",
-          "name": "쿠쿠홀딩스",
-          "price": "25,400",
-          "rate": "-1.93",
-          "val_eok": 5.8
+          "code": "0120G0",
+          "name": "삼양바이오팜",
+          "price": "49,800",
+          "rate": "-3.30",
+          "val_eok": 8.7
         },
         {
-          "code": "009450",
-          "name": "경동나비엔",
-          "price": "63,200",
-          "rate": "1.12",
-          "val_eok": 4.0
+          "code": "137310",
+          "name": "에스디바이오센서",
+          "price": "6,240",
+          "rate": "-1.42",
+          "val_eok": 2.6
         }
       ],
       "rank": 56
     },
     {
-      "no": 273,
-      "name": "자동차",
-      "change_rate": -2.02,
+      "no": 313,
+      "name": "석유와가스",
+      "change_rate": -2.64,
       "rise_count": 3,
-      "valid_count": 9,
-      "total_count": 10,
-      "rise_ratio": 33.3,
-      "today_val_eok": 1047.7,
-      "avg_val_eok": 2672.9,
-      "val_inc_ratio": -60.8,
+      "valid_count": 13,
+      "total_count": 13,
+      "rise_ratio": 23.1,
+      "today_val_eok": 1918.7,
+      "avg_val_eok": 2828.5,
+      "val_inc_ratio": -32.2,
       "leaders": [
         {
-          "code": "005380",
-          "name": "현대차",
-          "price": "264,500",
-          "rate": "-1.67",
-          "val_eok": 570.1
+          "code": "034730",
+          "name": "SK",
+          "price": "548,000",
+          "rate": "-1.26",
+          "val_eok": 715.2
         },
         {
-          "code": "000270",
-          "name": "기아",
-          "price": "96,200",
-          "rate": "-2.73",
-          "val_eok": 330.9
+          "code": "096770",
+          "name": "SK이노베이션",
+          "price": "90,900",
+          "rate": "-1.73",
+          "val_eok": 399.4
         },
         {
-          "code": "005387",
-          "name": "현대차2우B",
-          "price": "144,400",
-          "rate": "-0.62",
-          "val_eok": 74.6
+          "code": "078930",
+          "name": "GS",
+          "price": "72,800",
+          "rate": "-4.71",
+          "val_eok": 381.8
         }
       ],
       "rank": 57
     },
     {
+      "no": 263,
+      "name": "게임엔터테인먼트",
+      "change_rate": -3.8,
+      "rise_count": 0,
+      "valid_count": 5,
+      "total_count": 5,
+      "rise_ratio": 0.0,
+      "today_val_eok": 363.4,
+      "avg_val_eok": 412.8,
+      "val_inc_ratio": -12.0,
+      "leaders": [
+        {
+          "code": "259960",
+          "name": "크래프톤",
+          "price": "201,000",
+          "rate": "-2.19",
+          "val_eok": 151.3
+        },
+        {
+          "code": "036570",
+          "name": "NC",
+          "price": "177,200",
+          "rate": "-6.83",
+          "val_eok": 139.4
+        },
+        {
+          "code": "251270",
+          "name": "넷마블",
+          "price": "30,550",
+          "rate": "-4.38",
+          "val_eok": 43.3
+        }
+      ],
+      "rank": 58
+    },
+    {
+      "no": 285,
+      "name": "방송과엔터테인먼트",
+      "change_rate": -4.05,
+      "rise_count": 2,
+      "valid_count": 8,
+      "total_count": 8,
+      "rise_ratio": 25.0,
+      "today_val_eok": 396.8,
+      "avg_val_eok": 532.6,
+      "val_inc_ratio": -25.5,
+      "leaders": [
+        {
+          "code": "352820",
+          "name": "하이브",
+          "price": "178,400",
+          "rate": "-5.66",
+          "val_eok": 354.4
+        },
+        {
+          "code": "079160",
+          "name": "CJ CGV",
+          "price": "5,330",
+          "rate": "-2.56",
+          "val_eok": 28.3
+        },
+        {
+          "code": "037270",
+          "name": "YG PLUS",
+          "price": "3,140",
+          "rate": "-3.98",
+          "val_eok": 9.5
+        }
+      ],
+      "rank": 59
+    },
+    {
+      "no": 267,
+      "name": "IT서비스",
+      "change_rate": -4.45,
+      "rise_count": 0,
+      "valid_count": 13,
+      "total_count": 13,
+      "rise_ratio": 0.0,
+      "today_val_eok": 2829.3,
+      "avg_val_eok": 2681.6,
+      "val_inc_ratio": 5.5,
+      "leaders": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "price": "271,500",
+          "rate": "-5.24",
+          "val_eok": 1363.2
+        },
+        {
+          "code": "064400",
+          "name": "LG씨엔에스",
+          "price": "91,700",
+          "rate": "-2.34",
+          "val_eok": 895.1
+        },
+        {
+          "code": "307950",
+          "name": "현대오토에버",
+          "price": "410,000",
+          "rate": "-5.20",
+          "val_eok": 364.8
+        }
+      ],
+      "rank": 60
+    },
+    {
+      "no": 300,
+      "name": "양방향미디어와서비스",
+      "change_rate": -5.68,
+      "rise_count": 0,
+      "valid_count": 3,
+      "total_count": 3,
+      "rise_ratio": 0.0,
+      "today_val_eok": 2281.3,
+      "avg_val_eok": 1613.1,
+      "val_inc_ratio": 41.4,
+      "leaders": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "price": "147,400",
+          "rate": "-5.45",
+          "val_eok": 1687.1
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "price": "29,500",
+          "rate": "-5.75",
+          "val_eok": 577.0
+        },
+        {
+          "code": "020120",
+          "name": "키다리스튜디오",
+          "price": "3,785",
+          "rate": "-3.32",
+          "val_eok": 17.2
+        }
+      ],
+      "rank": 61
+    },
+    {
+      "no": 334,
+      "name": "무역회사와판매업체",
+      "change_rate": -6.94,
+      "rise_count": 0,
+      "valid_count": 7,
+      "total_count": 8,
+      "rise_ratio": 0.0,
+      "today_val_eok": 511.2,
+      "avg_val_eok": 333.8,
+      "val_inc_ratio": 53.1,
+      "leaders": [
+        {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "price": "48,250",
+          "rate": "-9.47",
+          "val_eok": 409.6
+        },
+        {
+          "code": "298020",
+          "name": "효성티앤씨",
+          "price": "264,500",
+          "rate": "-0.75",
+          "val_eok": 52.8
+        },
+        {
+          "code": "001120",
+          "name": "LX인터내셔널",
+          "price": "32,450",
+          "rate": "-3.42",
+          "val_eok": 39.3
+        }
+      ],
+      "rank": 62
+    },
+    {
       "no": 287,
       "name": "소프트웨어",
-      "change_rate": -2.91,
+      "change_rate": -7.2,
       "rise_count": 1,
       "valid_count": 2,
       "total_count": 2,
       "rise_ratio": 50.0,
       "today_val_eok": 0.2,
       "avg_val_eok": 0.8,
-      "val_inc_ratio": -75.5,
+      "val_inc_ratio": -70.7,
       "leaders": [
         {
           "code": "078000",
           "name": "텔코웨어",
-          "price": "13,780",
-          "rate": "0.73",
+          "price": "13,710",
+          "rate": "0.22",
           "val_eok": 0.2
         },
         {
@@ -14695,186 +14875,6 @@
           "price": "1,740",
           "rate": "-0.29",
           "val_eok": 0.0
-        }
-      ],
-      "rank": 58
-    },
-    {
-      "no": 263,
-      "name": "게임엔터테인먼트",
-      "change_rate": -3.36,
-      "rise_count": 0,
-      "valid_count": 5,
-      "total_count": 5,
-      "rise_ratio": 0.0,
-      "today_val_eok": 254.4,
-      "avg_val_eok": 412.8,
-      "val_inc_ratio": -38.4,
-      "leaders": [
-        {
-          "code": "259960",
-          "name": "크래프톤",
-          "price": "201,500",
-          "rate": "-1.95",
-          "val_eok": 105.3
-        },
-        {
-          "code": "036570",
-          "name": "NC",
-          "price": "178,100",
-          "rate": "-6.36",
-          "val_eok": 96.7
-        },
-        {
-          "code": "251270",
-          "name": "넷마블",
-          "price": "30,600",
-          "rate": "-4.23",
-          "val_eok": 33.5
-        }
-      ],
-      "rank": 59
-    },
-    {
-      "no": 267,
-      "name": "IT서비스",
-      "change_rate": -4.03,
-      "rise_count": 1,
-      "valid_count": 12,
-      "total_count": 12,
-      "rise_ratio": 8.3,
-      "today_val_eok": 2223.0,
-      "avg_val_eok": 2677.6,
-      "val_inc_ratio": -17.0,
-      "leaders": [
-        {
-          "code": "018260",
-          "name": "삼성에스디에스",
-          "price": "272,000",
-          "rate": "-5.06",
-          "val_eok": 1082.1
-        },
-        {
-          "code": "064400",
-          "name": "LG씨엔에스",
-          "price": "91,800",
-          "rate": "-2.24",
-          "val_eok": 709.1
-        },
-        {
-          "code": "307950",
-          "name": "현대오토에버",
-          "price": "409,500",
-          "rate": "-5.32",
-          "val_eok": 290.9
-        }
-      ],
-      "rank": 60
-    },
-    {
-      "no": 285,
-      "name": "방송과엔터테인먼트",
-      "change_rate": -4.05,
-      "rise_count": 1,
-      "valid_count": 8,
-      "total_count": 8,
-      "rise_ratio": 12.5,
-      "today_val_eok": 288.9,
-      "avg_val_eok": 532.6,
-      "val_inc_ratio": -45.8,
-      "leaders": [
-        {
-          "code": "352820",
-          "name": "하이브",
-          "price": "177,700",
-          "rate": "-6.03",
-          "val_eok": 254.8
-        },
-        {
-          "code": "079160",
-          "name": "CJ CGV",
-          "price": "5,310",
-          "rate": "-2.93",
-          "val_eok": 22.9
-        },
-        {
-          "code": "037270",
-          "name": "YG PLUS",
-          "price": "3,160",
-          "rate": "-3.36",
-          "val_eok": 7.8
-        }
-      ],
-      "rank": 61
-    },
-    {
-      "no": 300,
-      "name": "양방향미디어와서비스",
-      "change_rate": -5.27,
-      "rise_count": 0,
-      "valid_count": 3,
-      "total_count": 3,
-      "rise_ratio": 0.0,
-      "today_val_eok": 1793.1,
-      "avg_val_eok": 1613.1,
-      "val_inc_ratio": 11.2,
-      "leaders": [
-        {
-          "code": "035420",
-          "name": "NAVER",
-          "price": "147,400",
-          "rate": "-5.45",
-          "val_eok": 1287.0
-        },
-        {
-          "code": "035720",
-          "name": "카카오",
-          "price": "29,550",
-          "rate": "-5.59",
-          "val_eok": 493.6
-        },
-        {
-          "code": "020120",
-          "name": "키다리스튜디오",
-          "price": "3,880",
-          "rate": "-0.89",
-          "val_eok": 12.4
-        }
-      ],
-      "rank": 62
-    },
-    {
-      "no": 334,
-      "name": "무역회사와판매업체",
-      "change_rate": -6.34,
-      "rise_count": 0,
-      "valid_count": 7,
-      "total_count": 8,
-      "rise_ratio": 0.0,
-      "today_val_eok": 363.0,
-      "avg_val_eok": 333.8,
-      "val_inc_ratio": 8.8,
-      "leaders": [
-        {
-          "code": "047050",
-          "name": "포스코인터내셔널",
-          "price": "48,500",
-          "rate": "-9.01",
-          "val_eok": 300.3
-        },
-        {
-          "code": "298020",
-          "name": "효성티앤씨",
-          "price": "266,500",
-          "rate": "0.00",
-          "val_eok": 38.4
-        },
-        {
-          "code": "001120",
-          "name": "LX인터내셔널",
-          "price": "33,050",
-          "rate": "-1.64",
-          "val_eok": 17.5
         }
       ],
       "rank": 63
